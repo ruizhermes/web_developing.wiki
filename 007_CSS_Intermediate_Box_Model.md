@@ -20,9 +20,11 @@ There are **four** properties that can be manipulated:
 
 ```css
 p{
-    width: 200px;
-    width: 50%; 
+    
     height: 200px;
+    
+    width: 200px;
+    width: 50%;
     /* this will be 50% of the parent element. If window size changes 
        also the element size changes */
 
