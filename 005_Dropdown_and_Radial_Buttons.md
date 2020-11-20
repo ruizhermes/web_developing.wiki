@@ -10,7 +10,7 @@
 <input type="checkbox>
 ```
 
-Using radio buttons to give the choice to chooice between options
+Using radio buttons to give the choice to chooce between options
 
 ```html
 <p>Do you like dogs or cats? </p>

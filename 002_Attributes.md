@@ -11,3 +11,5 @@ Examples of tags with attributes:
 <p class="selected">woof woof</p>
 <a href="www.google.com">Click to go to Google</a>
 ```
+
+where in this examples the `src`, `class`, and `href` correspond to the `attribute_name` and the values `corky.png`, `selected` and `www.google.com` correspond to the value. 
